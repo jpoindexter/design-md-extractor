@@ -271,3 +271,9 @@ See [`docs/architecture`](docs/architecture) and [`docs/schema`](docs/schema) fo
 ## License
 
 [MIT](LICENSE) © Jason Poindexter
+
+## A task to try
+
+Extract tokens from a site you maintain. Compare one reported color and one spacing value with the computed styles on that page.
+
+Open [design-md-extractor](skill/SKILL.md).
